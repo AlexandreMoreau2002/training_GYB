@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/AlexandreMoreau2002/training_GYB_next.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/AlexandreMoreau2002/training_GYB_django.git
